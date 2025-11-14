@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS — Outubro | Totalplast vs. Innova</title>
+<style>
+  :root{
+    --bg:#ffffff; --ink:#0f172a; --muted:#475569;
+    --blue:#0b5bd3; --blue-600:#1d4ed8; --blue-700:#1e40af;
+    --slate:#e2e8f0; --slate-100:#f1f5f9;
+    --ok:#059669; /* verde para valores em R$ */
+    --radius:16px; --shadow:0 6px 18px rgba(15,23,42,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+  .wrap{max-width:1200px;margin:0 auto;padding:24px}
+
+  /* HEADER (título à direita) */
+  .hero{
+    background:#fff;border:1px solid var(--slate);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:18px 22px;display:flex;align-items:center;gap:16px;margin-bottom:18px
+  }
+  .logoBox{display:flex;align-items:center;gap:10px}
+  .titleBox{margin-left:auto;text-align:right}
+  .titleBox h1{font-size:26px;margin:0;color:#0b2a6f;letter-spacing:.2px}
+  .titleBox .sub{color:var(--muted);font-size:13px;margin-top:4px}
+
+  /* SECTION (tags + botões) */
+  .section{
+    background:#fff;border:1px solid var(--slate);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:18px;margin-bottom:18px
+  }
+  .section h2{margin:0 0 8px;font-size:18px;color:var(--blue-700)}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}
+  .pill{background:#0b5bd3;color:#fff;border-radius:999px;padding:6px 10px;font-size:12px}
+
+  /* GRID + CARDS KPI */
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+  .card{
+    background:#fff;border:1px solid var(--slate);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:16px
+  }
+  .card h3{margin:0 0 8px;font-size:16px;color:var(--blue-700)}
+  .kpi{display:flex;flex-direction:column;gap:2px}
+  .kpi .label{font-size:12px;color:var(--muted)}
+  .kpi .value{font-size:22px;line-height:1.15;font-weight:800;color:var(--blue-700)} /* tamanho uniforme */
+  .kpi .value.currency{color:var(--ok)} /* R$ em verde */
+  .kpi.small .value{font-size:18px}
+  .muted{color:var(--muted);font-size:12px}
+
+  /* BOTÕES de volume */
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{
+    background:#fff;border:1px solid var(--slate);color:var(--ink);
+    padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;transition:.15s;
+  }
+  .btn:hover{border-color:var(--blue-600);color:var(--blue-600)}
+  .btn.active{background:var(--blue-700);color:#fff;border-color:transparent}
+
+  @media (max-width:960px){
+    .grid > *{grid-column:span 12}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HEADER -->
+    <div class="hero">
+      <div class="logoBox">
+        <!-- LOGO 3× MAIOR -->
+        <img alt="Tramontina" style="height:132px"
+             src="data:image/png;base64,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">
+      </div>
+      <div class="titleBox">
+        <h1>Acompanhamento de custos — PS</h1>
+        <div class="sub">Outubro • Totalplast vs. Innova</div>
+      </div>
+    </div>
+
+    <!-- TAGS + BOTÕES -->
+    <div class="section">
+      <div class="bar">
+        <span class="pill">Unidade: R$/kg</span>
+        <span class="pill">Moeda: BRL</span>
+        <span class="pill">Período: Outubro</span>
+      </div>
+      <h2>Volume de compra para projeção</h2>
+      <div class="btns" id="volBtns">
+        <button class="btn active" data-kg="25000">25.000 kg</button>
+        <button class="btn" data-kg="50000">50.000 kg</button>
+        <button class="btn" data-kg="75000">75.000 kg</button>
+      </div>
+      <div class="muted" style="margin-top:6px">Os cards abaixo se ajustam ao volume selecionado.</div>
+    </div>
+
+    <!-- CARD DE ECONOMIA (recolocado, sem o título "Resumo de economia") -->
+    <div class="grid" id="economyRow">
+      <div class="card" style="grid-column:span 12">
+        <div class="kpi"><div class="label">Custo evitado (mês)</div><div class="value currency" id="kEcoMes">R$ 35.350,00</div></div>
+        <div class="kpi"><div class="label">Custo evitado (ano)</div><div class="value currency" id="kEcoAno">R$ 424.200,00</div></div>
+        <div class="kpi small"><div class="label">% de redução (calculada)</div><div class="value" id="kPctCalc">15,37%</div></div>
+      </div>
+    </div>
+
+    <!-- CARDS DOS FORNECEDORES -->
+    <div class="grid">
+      <div class="card" style="grid-column:span 6">
+        <h3>Totalplast</h3>
+        <div class="kpi"><div class="label">Preço (R$/kg)</div><div class="value currency" id="kPrecoT">R$ 7,786</div></div>
+        <div class="kpi small"><div class="label">Volume</div><div class="value" id="kVolT">25.000 kg</div></div>
+        <div class="kpi"><div class="label">Total (R$)</div><div class="value currency" id="kTotT">R$ 194.650,00</div></div>
+      </div>
+
+      <div class="card" style="grid-column:span 6">
+        <h3>Innova</h3>
+        <div class="kpi"><div class="label">Preço (R$/kg)</div><div class="value currency" id="kPrecoI">R$ 9,20</div></div>
+        <div class="kpi small"><div class="label">Volume</div><div class="value" id="kVolI">25.000 kg</div></div>
+        <div class="kpi"><div class="label">Total (R$)</div><div class="value currency" id="kTotI">R$ 230.000,00</div></div>
+      </div>
+    </div>
+
+    <p class="muted" style="margin-top:8px">Elaborado por: Ronier Cezar dos Santos</p>
+  </div>
+
+<script>
+  // Preços
+  const precoT = 7.786; // Totalplast (R$/kg)
+  const precoI = 9.20;  // Innova (R$/kg)
+
+  // Helpers pt-BR
+  const fmtMoeda = (v)=> v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2});
+  const fmtNum   = (v)=> v.toLocaleString('pt-BR');
+  const fmtPct   = (v)=> v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}) + '%';
+
+  function atualizar(kg){
+    const totT = precoT * kg;
+    const totI = precoI * kg;
+    const ecoMes = totI - totT;
+    const ecoAno = ecoMes * 12;
+    const pctCalc = (ecoMes / totI) * 100;
+
+    // Economia (card recolocado)
+    document.getElementById('kEcoMes').textContent = fmtMoeda(ecoMes);
+    document.getElementById('kEcoAno').textContent = fmtMoeda(ecoAno);
+    document.getElementById('kPctCalc').textContent = fmtPct(pctCalc);
+
+    // KPIs Totalplast
+    document.getElementById('kPrecoT').textContent = fmtMoeda(precoT);
+    document.getElementById('kVolT').textContent   = fmtNum(kg) + ' kg';
+    document.getElementById('kTotT').textContent   = fmtMoeda(totT);
+
+    // KPIs Innova
+    document.getElementById('kPrecoI').textContent = fmtMoeda(precoI);
+    document.getElementById('kVolI').textContent   = fmtNum(kg) + ' kg';
+    document.getElementById('kTotI').textContent   = fmtMoeda(totI);
+  }
+
+  // Botões de volume
+  const btns = document.querySelectorAll('#volBtns .btn');
+  btns.forEach(b=>{
+    b.addEventListener('click',()=>{
+      btns.forEach(x=>x.classList.remove('active'));
+      b.classList.add('active');
+      atualizar(Number(b.dataset.kg));
+    });
+  });
+
+  // Inicial: 25.000 kg
+  atualizar(25000);
+</script>
+</body>
+</html>
+
+
+
+
